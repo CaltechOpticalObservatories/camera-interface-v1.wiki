@@ -34,4 +34,8 @@ their home directory.
 Do not run cmake or make from the same directory as the CMakeLists.txt file. Change to the
 build directory and run cmake and then make from there, as follows (keystrokes entered by
 the user are shown in blue):
-
+```c
+[developer@localhost ~]$ cd Software/camera-interface/build
+[developer@localhost build]$ cmake ..
+[developer@localhost build]$ make
+```
