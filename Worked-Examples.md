@@ -39,3 +39,6 @@ the user are shown in blue):
 [developer@localhost build]$ cmake ..
 [developer@localhost build]$ make
 ```
+
+The executable binary programs are located in ~/Software/camera-interface/bin and for the
+remaining examples in this document it will be assumed that they are in the user's path.
