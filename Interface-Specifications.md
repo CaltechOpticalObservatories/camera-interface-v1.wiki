@@ -27,3 +27,24 @@ command are indicated in the 3rd column of Table 1 by the command which changes 
 | KEY | Description | Command override? |
 |-|-|-|
 | ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_PORT | Port number for Archon controller communications `Archon only` | no |
+| EXPOSE_PARAM | Archon parameter used to trigger an exposure (param=1 to trigger exposure) `Archon only` | no |
+| SHUTENABLE_PARAM | Archon parameter used to enable/disable shutter opening on exposure (see
+SHUTENABLE_ENABLE and
+SHUTENABLE_DISABLE) `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+
+
+
+
+
+
+
+
