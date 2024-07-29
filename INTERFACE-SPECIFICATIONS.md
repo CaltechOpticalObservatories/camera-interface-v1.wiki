@@ -26,4 +26,4 @@ command are indicated in the 3rd column of Table 1 by the command which changes 
 *Table 1. Server configuration keywords*
 | KEY | Description | Command override? |
 |-|-|-|
-| ARCHON_IP | IP address for Archon controller communications =Archon only= | no |
+| ARCHON_IP | IP address for Archon controller communications ==Archon only== | no |
