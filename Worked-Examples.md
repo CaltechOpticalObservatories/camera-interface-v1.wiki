@@ -49,6 +49,7 @@ file is shown at left and one for AstroCam is shown at right. The `astrocam.cfg`
 shown at right illustrates how to define `DEFAULT_FIRMWARE` as an array for multiple
 controllers. In this example the system supports four PCI cards.
 
+### Example archon.cfg
 ```c
 # Example archon.cfg
 #
@@ -66,6 +67,10 @@ ASYNCPORT=1234
 # asynchronous message port
 ASYNCGROUP=239.1.1.234
 LOGPATH=/home/logs
+```
+
+### Example astrocam.cfg
+```c
 # Example astrocam.cfg supports 4 controllers
 #
 DEFAULT_FIRMWARE=(0 /home/dsp/E2V4240/tim.lod)
