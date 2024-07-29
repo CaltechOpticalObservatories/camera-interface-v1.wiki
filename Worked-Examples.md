@@ -42,3 +42,9 @@ the user are shown in blue):
 
 The executable binary programs are located in ~/Software/camera-interface/bin and for the
 remaining examples in this document it will be assumed that they are in the user's path.
+
+## Configuration
+Example configuration files are shown in Figure 2 where an Archon-suitable configuration
+file is shown at left and one for AstroCam is shown at right. The `astrocam.cfg` example
+shown at right illustrates how to define `DEFAULT_FIRMWARE` as an array for multiple
+controllers. In this example the system supports four PCI cards.
