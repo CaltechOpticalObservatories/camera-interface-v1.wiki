@@ -1,4 +1,4 @@
-## Compilation
+## COMPILATION
 Edit the file CMakeLists.txt. The first few lines contain user definitions, as shown below.
 
 ```c
@@ -42,7 +42,7 @@ build directory and run cmake and then make from there, as follows:
 The executable binary programs are located in ~/Software/camera-interface/bin and for the
 remaining examples in this document it will be assumed that they are in the user's path.
 
-## Configuration
+## CONFIGURATION
 Example configuration files are shown in Figure 2 where an Archon-suitable configuration
 file is shown at left and one for AstroCam is shown at right. The `astrocam.cfg` example
 shown at right illustrates how to define `DEFAULT_FIRMWARE` as an array for multiple
@@ -88,7 +88,7 @@ ASYNCGROUP=239.1.1.234
 LOGPATH=/home/E2V4240/logs
 ```
 
-## Running The Server
+## RUNNING THE SERVER
 It is assumed that the detector controller server has been compiled, that the executable is
 named "camerad" and that it is in the user's path, and that it is run in the foreground of its
 own terminal.
@@ -102,7 +102,7 @@ lines to server
 applied 7 configuration lines to controller
 ```
 
-## The Simplest Command-Line Exposure
+## A SIMPLE CLIENT
 The most simple example is taking a single exposure and saving it to a FITS file. It is
 assumed that the user is typing in a terminal on the host which is running the detector
 controller server and that the server is running in another terminal or as a daemon.
