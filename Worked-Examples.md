@@ -48,3 +48,40 @@ Example configuration files are shown in Figure 2 where an Archon-suitable confi
 file is shown at left and one for AstroCam is shown at right. The `astrocam.cfg` example
 shown at right illustrates how to define `DEFAULT_FIRMWARE` as an array for multiple
 controllers. In this example the system supports four PCI cards.
+
+```c
+# Example archon.cfg
+#
+ARCHON_IP=192.168.1.2
+ARCHON_PORT=4242
+DEFAULT_FIRMWARE=/home/acf/archon.acf
+EXPOSE_PARAM=Expose
+IMDIR=/data
+BASENAME=image
+NBPORT=3030
+# non-blocking port
+BLKPORT=3031
+# blocking port
+ASYNCPORT=1234
+# asynchronous message port
+ASYNCGROUP=239.1.1.234
+LOGPATH=/home/logs
+# Example astrocam.cfg supports 4 controllers
+#
+DEFAULT_FIRMWARE=(0 /home/dsp/E2V4240/tim.lod)
+DEFAULT_FIRMWARE=(1 /home/dsp/E2V4240/tim.lod)
+DEFAULT_FIRMWARE=(2 /home/dsp/E2V4240/tim.lod)
+DEFAULT_FIRMWARE=(3 /home/dsp/E2V4240/tim.lod)
+IMDIR=/Data/E2V4240
+BASENAME=image
+NBPORT=4000
+# non-blocking port
+BLKPORT=4001
+# blocking port
+ASYNCPORT=2345
+# asynchronous message port
+ASYNCGROUP=239.1.1.234
+LOGPATH=/home/E2V4240/logs
+```
+*Figure 2. Example server configuration file*
+
