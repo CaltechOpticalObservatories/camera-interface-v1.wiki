@@ -101,3 +101,23 @@ lines to server
 2021-07-09T23:28:29.965283 (Archon::Interface::configure_controller)
 applied 7 configuration lines to controller
 ```
+
+## The Simplest Command-Line Exposure
+The most simple example is taking a single exposure and saving it to a FITS file. It is
+assumed that the user is typing in a terminal on the host which is running the detector
+controller server and that the server is running in another terminal or as a daemon.
+
+```c
+[developer@localhost ~]$ telnet localhost 3031
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+open
+DONE
+load
+DONE
+expose
+DONE
+```
+
+
