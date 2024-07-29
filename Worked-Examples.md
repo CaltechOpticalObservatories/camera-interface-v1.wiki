@@ -1,7 +1,7 @@
 ## Compilation
 Edit the file CMakeLists.txt. The first few lines contain user definitions, as shown below.
 
-```
+```c
 #
 #
 #
