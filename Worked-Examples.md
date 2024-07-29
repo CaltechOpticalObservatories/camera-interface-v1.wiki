@@ -21,3 +21,17 @@ set(PROJECT_BASE_DIR $ENV{HOME}/Software/camera-interface)
 # This prints a large number of debugging messages and may be eliminated in future releases:
 #add_definitions(-DLOGLEVEL_DEBUG)
 ```
+
+Allowable interface types are (as indicated in the file), AstroCam or Archon . As shown in the
+above example, this user has set the interface type to Archon.
+Next, indicate where your software has been installed, using the syntax:
+```c
+set(PROJECT_BASE_DIR $ENV{HOME}/Software/camera-interface)
+```
+Above, this user has installed the software in the Software/camera-interface/ sub-directory in
+their home directory.
+
+Do not run cmake or make from the same directory as the CMakeLists.txt file. Change to the
+build directory and run cmake and then make from there, as follows (keystrokes entered by
+the user are shown in blue):
+
