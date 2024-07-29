@@ -45,12 +45,25 @@ access the data, which are stored in standard FITS file format.
 | Abbreviation | Description |
 |----|----|
 | ACF | Archon Configuration File |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
-| API | test |
+| API | Application Programming Interface |
+| ARC | Astronomical Research Cameras, Inc. (a.k.a. "Leach") |
+| BOI | Band of Interest |
+| CIT | California Institute of Technology |
+| CLI | Command Line Interface |
+| COO | Caltech Optical Observatories |
+| DMA | Direct Memory Access |
+| DRP | Data Reduction Pipeline |
+| FITS | Flexible Image Transport System |
+| GUI | Graphical User Interface |
+| ICD | Interface Control Document |
+| ICS | Instrument Control Software |
+| IP | Internet Protocol |
+| OIR | (COO) Optical / Infrared Service Center |
+| PCI/e | Peripheral Component Interconnect/express |
+| ROI | Region of Interest |
+| SNR | Signal to Noise Ratio |
+| STA | Semiconductor Technology Associates, Inc. |
+| TCP | Transmission Control Protocol |
+| TCS | Telescope Control System |
+| UDP | User Datagram Protocol |
+| UTC | Universal Coordinated Time |
