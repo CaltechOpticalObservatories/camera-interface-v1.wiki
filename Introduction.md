@@ -42,6 +42,7 @@ access the data, which are stored in standard FITS file format.
 
 
 ## Akronyms
+|test|test|
 |----|----|
 |ACF|Archon Configuration File|
-|||
+|test|test|
