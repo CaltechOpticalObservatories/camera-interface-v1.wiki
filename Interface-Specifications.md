@@ -32,8 +32,8 @@ command are indicated in the 3rd column of Table 1 by the command which changes 
 | SHUTENABLE_PARAM | Archon parameter used to enable/disable shutter opening on exposure (see SHUTENABLE_ENABLE and SHUTENABLE_DISABLE) `Archon only` | no |
 | SHUTENABLE_ENABLE | `optional` Value to write parameter identified by SHUTENABLE_PARAM which enables shutter opening on exposure. Default value is 1 if omitted. `Archon only` | no |
 | SHUTENABLE_DISABLE | `optional` Value to write parameter identified by SHUTENABLE_PARAM which **disables** shutter opening on exposure. Default value is 0 if omitted. `Archon only` | no |
-| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
-| ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
+| HDR_SHIFT | Sets the number of bits to right-shift the Archon buffer when in HDR mode, i.e. SAMPLEMODE=1, 32 bits per pixel. `Archon only` | hdrshift |
+| TRIGIN_EXPOSE_PARAM | Parameter name used to control normal, timed exposures triggered externally by TRIGIN. See External Triggering §8.1. `Archon only` | no |
 | ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
 | ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
 | ARCHON_IP | IP address for Archon controller communications `Archon only` | no |
