@@ -39,3 +39,7 @@ interface because data can be written to any (shared) disk; no special interface
 access the data, which are stored in standard FITS file format.
 
 ![image](https://github.com/user-attachments/assets/99238a58-758e-4f6d-9c11-bc0a0fc3e009)
+
+
+## Akronyms
+|ACF|Archon Configuration File|
