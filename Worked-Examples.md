@@ -88,5 +88,5 @@ ASYNCPORT=2345
 ASYNCGROUP=239.1.1.234
 LOGPATH=/home/E2V4240/logs
 ```
-*Figure 2. Example server configuration file*
+
 
