@@ -41,8 +41,16 @@ access the data, which are stored in standard FITS file format.
 ![image](https://github.com/user-attachments/assets/99238a58-758e-4f6d-9c11-bc0a0fc3e009)
 
 
-## Akronyms
-|test|test|
+## ABBREVIATIONS , DEFINITIONS AND NOMENCLATURE
+| Abbreviation | Description |
 |----|----|
-|ACF|Archon Configuration File|
-|test|test|
+| ACF | Archon Configuration File |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
+| API | test |
