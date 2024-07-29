@@ -14,5 +14,5 @@ that any client can utilize it in any environment, whether that be in a lab/test
 setting or as part of a suite of other software modules of a deployed instrument in a larger
 observatory environment.
 The intended audience for this document includes the following:
-• detector engineers who wish to interface to a detector controller directly
-• programmers who are integrating a detector controller into an instrument
+- detector engineers who wish to interface to a detector controller directly
+- programmers who are integrating a detector controller into an instrument
