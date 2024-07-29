@@ -32,8 +32,7 @@ Above, this user has installed the software in the Software/camera-interface/ su
 their home directory.
 
 Do not run cmake or make from the same directory as the CMakeLists.txt file. Change to the
-build directory and run cmake and then make from there, as follows (keystrokes entered by
-the user are shown in blue):
+build directory and run cmake and then make from there, as follows:
 ```c
 [developer@localhost ~]$ cd Software/camera-interface/build
 [developer@localhost build]$ cmake ..
@@ -89,4 +88,16 @@ ASYNCGROUP=239.1.1.234
 LOGPATH=/home/E2V4240/logs
 ```
 
-
+## Running The Server
+It is assumed that the detector controller server has been compiled, that the executable is
+named "camerad" and that it is in the user's path, and that it is run in the foreground of its
+own terminal.
+```c
+[developer@localhost ~]$ camerad /home/user/camera.cfg
+2021-07-09T23:28:29.965163 (Camera::main) this version built Jul 9 2021 16:07:03
+2021-07-09T23:28:29.965187 (Camera::main) 13 lines read from /home/user/camera.cfg
+2021-07-09T23:28:29.965196 (Camera::Server::configure_server) applied 4 configuration
+lines to server
+2021-07-09T23:28:29.965283 (Archon::Interface::configure_controller)
+applied 7 configuration lines to controller
+```
