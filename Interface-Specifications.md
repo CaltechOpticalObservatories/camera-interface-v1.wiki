@@ -145,3 +145,35 @@ end
 $HOME/bin/sendsockcmd -h $camhost -p $camport "$command" -t $camtimeout
 ```
 
+### Telnet
+An example client can be as simple as using the telnet command which uses the Telnet
+application protocol. This can be useful as a quick check, or as a way to provide a simple,
+"no-code" CLI for test and engineering purposes by using telnet to connect to the blocking
+port. 
+
+An example telnet session might look like the following:
+
+```c
+[developer@localhost ~]$ telnet localhost 3031
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+open
+DONE
+load
+DONE
+buffer 4200 4200
+35280000 DONE
+geometry 4200 4200
+4200 4200 DONE
+exptime 2000
+2000 DONE
+expose
+DONE
+```
+
+## DAEMONIZE
+The user may choose to run the detector controller server as a daemon 2 . This might be
+done to ensure that the server runs independently of user activity such as logins, logouts,
+accidently closing a terminal, etc. To run the server as a daemon, add "-d" to the command
+line when starting the application or set DAEMON=yes in the server's configuration file.
