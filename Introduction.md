@@ -19,3 +19,22 @@ observatory environment.
 The intended audience for this document includes the following:
 - detector engineers who wish to interface to a detector controller directly
 - programmers who are integrating a detector controller into an instrument
+
+
+## SCOPE
+The broken black line in Figure 1 illustrates the interface that this document describes, which
+is the client interface to the detector controller server (blue box in the figure).
+
+The grey box at left is any detector controller, e.g. Archon or ARC. The interface between
+the detector controller server and the detector controller hardware is indicated by the green
+arrows, the details of which are beyond the scope of this document.
+
+Possible clients are shown by the grey boxes to the right of the interface line. Details of
+clients suitable for communicating with the detector controller server is beyond the scope of
+this document, although suggestions and example clients will be given in Section 3.4.
+
+Pixel data written by the detector controller server are shown crossing to the right of the
+interface because data can be written to any (shared) disk; no special interface is required to
+access the data, which are stored in standard FITS file format.
+
+![image](https://github.com/user-attachments/assets/99238a58-758e-4f6d-9c11-bc0a0fc3e009)
