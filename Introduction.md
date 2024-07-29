@@ -1,5 +1,5 @@
 ## BACKGROUND
-COO has developed generic detector controller software suitable for operating both
+COO has developed a generic detector controller software suitable for operating both
 STA/Archon and Astronomical Research Camera (a.k.a. "Leach") detector controllers.
 Regardless of the type of detector (e.g. CCD, IR) a detector controller must perform the
 same set of functions. These include configuring the controller hardware (load waveforms,
