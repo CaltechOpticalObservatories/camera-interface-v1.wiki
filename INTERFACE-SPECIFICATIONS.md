@@ -16,7 +16,7 @@ KEY=(IDX VALUE)
 KEY=(IDX VALUE)
 etc.
 ```
-This will assign VALUE to index IDX in an array of keys of name KEY. Allowed keywords are
+This will assign `VALUE` to index `IDX` in an array of keys of name `KEY`. Allowed keywords are
 shown in Table 1. Any text following the number sign "#" is ignored and may be used to
 include comments. Some of these keys can only be set in the configuration file and cannot
 be changed while the server is running, but others are simply defaults which can be readily
