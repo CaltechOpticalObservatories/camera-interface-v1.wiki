@@ -21,6 +21,7 @@ The intended audience for this document includes the following:
 - programmers who are integrating a detector controller into an instrument
 
 
+
 ## SCOPE
 The broken black line in Figure 1 illustrates the interface that this document describes, which
 is the client interface to the detector controller server (blue box in the figure).
