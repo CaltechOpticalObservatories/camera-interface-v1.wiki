@@ -27,7 +27,7 @@ This section describes the syntax recognized by the server, listed in alphabetic
 Where a command can be used for setting or getting a parameter, the parameter value is shown as an optional argument in \[ square brackets \]. Required arguments are shown in &lt;angled brackets&gt;. Either-or arguments are separated by the "vertical bar" | symbol. Commands sent to, and responses returned from the server are shown in courier font. Non-literals are shown in _italics_; _e.g._, "basename \[_value_\]" means **not the word** "_value_" but that **_a_** _value_ should be supplied, while "autodir \[yes|no\]" means that the literal word "yes" or "no" should be supplied. Commands accepted by only one controller or the other are indicated appropriately as ARC or Archon.
 
 
-### **abort** – abort an exposure in progress (ARC-only)
+### abort – abort an exposure in progress (ARC-only)
 
 usage: abort
 
@@ -37,7 +37,7 @@ ERROR on error
 
 Aborts an exposure currently in progress. This can abort any stage, the exposure delay, readout, etc. Currently only available on ARC (AstroCam).
 
-### **amplifier** – set or get which detector amplifier(s) to use
+### amplifier – set or get which detector amplifier(s) to use
 
 usage: amplifier \[ _ampsel_ \]
 
