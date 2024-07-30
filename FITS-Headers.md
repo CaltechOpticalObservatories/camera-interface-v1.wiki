@@ -53,4 +53,4 @@ Table . Automatically-generated secondary FITS HDU keywords
 
 ## Header data collection timing
 
-The writekeys command (§4.3.43) controls when the FITS header keywords are written.
+The writekeys command controls when the FITS header keywords are written.
