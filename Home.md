@@ -1,4 +1,4 @@
-## BACKGROUND
+## Background
 COO has developed a generic detector controller software suitable for operating both
 STA/Archon and Astronomical Research Camera (a.k.a. "Leach") detector controllers.
 Regardless of the type of detector (e.g. CCD, IR) a detector controller must perform the
@@ -22,7 +22,7 @@ The intended audience for this document includes the following:
 
 
 
-## SCOPE
+## Scope
 The broken black line in Figure 1 illustrates the interface that this document describes, which
 is the client interface to the detector controller server (blue box in the figure).
 
@@ -41,7 +41,7 @@ access the data, which are stored in standard FITS file format.
 ![image](https://github.com/user-attachments/assets/99238a58-758e-4f6d-9c11-bc0a0fc3e009)
 *Figure 1. Detector Controller Server Interfaces*
 
-## ABBREVIATIONS
+## Abbreviations
 | Abbreviation | Description |
 |----|----|
 | ACF | Archon Configuration File |
